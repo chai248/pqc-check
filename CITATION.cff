@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: PQC Check by 2 Fours are 8
+message: If you use this tool, please cite it as below.
+type: software
+authors:
+  - name: 2 Fours are 8
+    website: https://2fours8.com/
+version: 1.0.0
+date-released: 2026-12-31
+license: MIT
+url: https://github.com/chai248/pqc-check
+repository-code: https://github.com/chai248/pqc-check
